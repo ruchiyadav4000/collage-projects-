@@ -1,0 +1,379 @@
+*{
+    margin:0;
+    padding: 0;
+    
+     }
+
+    /* navaar */ 
+    .navvar{
+        display: flex; 
+        position: relative;
+        flex-wrap: wrap;
+        align-items: center;
+        /* justify-content: center; */
+        text-align: center;
+        top:0px;
+    
+
+        
+    }
+    .navvar ul {
+        display: flex;
+        font-family: 'Bree Serif', serif;
+        font-family: 'PT Serif', serif;
+
+
+
+        
+    }
+    .navvar ul li {
+       list-style: none;
+       font-size: 1.4rem;
+       font-family:'Bree Serif', serif;
+
+    
+    }
+    .navvar ul li a{
+        /* color:white; */
+        text-decoration: none;
+        display: block;
+        /* border-radius: 12px; */
+        padding: 3px 19px;
+        color: white;
+        margin-left: 23px;
+        font-family:'Bree Serif', serif;
+
+    }
+    .navvar ul li a:hover{
+        color: black;
+        background-color: rgb(148, 136, 136);
+    }
+
+
+    .navvar::before{
+        content: "";
+        background: black;
+        position: absolute;
+        width:100%;
+        top:0 px;
+        left:0 px;
+        opacity:0.83;
+        width:100%;
+        height: 75px;
+        z-index: -1;
+    
+    }
+    .logo{
+        margin:10px 24px;
+    }
+    .logo img{
+        width:58px;
+        height:58px;
+        margin:3px 6px;
+    
+    }
+    
+/* utility class */
+.h-primary{
+    font-size: 2.5rem;
+    margin:2px 2px;
+    padding:12px 12px;
+    font-family: 'Bree Serif', serif;
+  font-family: 'PT Serif', serif;
+
+
+}
+.h-secondary{
+    font-size: 2.3rem;
+    margin-top: 5px;
+    padding:2px 2px;
+    font-family: 'Bree Serif', serif;
+    font-family: 'PT Serif', serif;
+}
+
+/* 
+home section */
+
+#home{
+    display: flex;
+    flex-direction: column;
+    padding: 1px 20px;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+}
+#home::before{
+    
+    content: "";
+    position: absolute;
+    height:588px;
+    width:100%;
+    top:0 px;
+    left:0 px;
+    z-index:-1;
+    display: block;
+    opacity: 0.89;
+  background: url("cc.jpg.jpg") no-repeat center center/cover;
+}
+
+    #home h1{
+     color: white;     
+     text-align: center;
+     font-family: 'Bree Serif', serif;
+     font-family: 'PT Serif', serif;
+     margin-top: 40px;
+    
+    } 
+
+    #home p{
+        color: white;     
+        text-align: center;
+        font-size: 1.5rem;
+        font-family: 'Bree Serif', serif;
+        font-family: 'PT Serif', serif;
+        padding: 2px;
+
+       }
+
+
+       .btn{
+        margin: 20px;
+        padding: 6px 20px;
+        border-radius: 50px;
+        border: 2px solid white;
+        background-color:  rgb(85, 81, 81);
+        color:white;
+        width: 160px;
+        height: 42px;
+        margin: auto;
+        cursor: pointer;
+        display: block;
+        font-size: 1.23rem;
+        font-family: 'Bree Serif', serif;
+        font-family: 'PT Serif', serif;
+     }
+
+       .btn:hover{
+         background-color: rgb(154, 135, 135);
+         color: black;
+    
+        } 
+
+
+       /* services container */
+
+       .services-container{
+        margin:100px 8px;
+        height: 300px;
+    }
+
+    .services-container h1{
+    
+     text-align: center;
+     font-family: 'Bree Serif', serif;
+     font-family: 'PT Serif', serif;
+     font-size: 2.3rem;
+    }
+
+    #services{
+    display: flex;
+    margin:10px 6px;
+        
+ }
+    
+    #services .box{
+        border: 2px solid brown;
+        margin: 4px 8px;
+        padding:12px 12px;
+        background-color:rgb(235, 229, 229);
+        border-radius: 20px;
+        justify-content: center;
+        align-items: center;
+        display: auto;
+    }
+    .box h2{
+        font-size: 1.54rem;
+        text-align: center;
+        margin-top: 8px;
+        font-family: 'Bree Serif', serif;
+        font-family: 'PT Serif', serif;
+
+        
+    }
+    .box p{
+        text-align: center;
+        font-family: 'Bree Serif', serif;
+      font-family: 'PT Serif', serif;
+
+    }
+     #services .box img{
+        width:180px;
+        height: 135px;
+        margin: auto;
+        display: block;
+    }
+/* client section */
+
+    #client-section{
+        
+        position: relative;
+        
+    }
+
+    #client-section h1{
+    text-align: center;
+    /* margin-top: 2px; */
+        
+    } 
+    
+
+     #client-section::before{
+        content: "";
+        height:100%;
+        top:0px;
+        left:0px;
+        width: 100%;
+        opacity: 0.4;
+        background: url("istockphoto-976736436-1024x1024.jpg")no-repeat center center/cover;
+        position: absolute;
+        z-index: -1;
+        
+    }
+    
+
+    .clients{
+        display:flex;
+        margin-top: 2px;
+        text-align: center;
+         justify-content: center;
+        align-items: center;
+    }
+    .clients img{
+    height: 184px; 
+    
+    }
+
+    .client-iteam{
+        padding:  20px 20px;
+        margin-top: 2px;
+    }
+/* 
+contact details */
+   
+#contact{
+position: relative;
+} 
+#contact::before
+{
+    content: "";
+        height:100%;
+        top:0px;
+        left:0px;
+        width: 100%;
+        opacity: 0.4;
+        background: url("bg.jpg")no-repeat center center/cover;
+        position: absolute;
+        z-index: -1; 
+    /* margin-top: 2px; */
+}
+
+#contact-box{
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+#contact h1{
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+#contact-box input{
+font-size: 1.2rem;
+text-align: center;
+justify-content: center;
+align-items: center;
+margin:2px 2px;
+padding: 4px 4px;
+font-family: 'Bree Serif', serif;
+font-family: 'PT Serif', serif;
+
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+}
+
+
+
+.center{
+    text-align: center;
+    justify-content: center;
+    margin:4px 4px;
+
+}
+
+.services-container,img{
+    /* box-shadow: 10px 10px 20px rgb(61, 60, 60); */
+    filter: drop-shadow(10px 10px 20px rgb(61, 60, 60));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   /* .iteam{ 
+    background:url("menu.jpg") no-repeat center center/cover;
+    display: flex; 
+    color: white;
+  }
+
+.iteam1 h2{
+align-items: center;
+text-align: center;
+margin: 5px 5px;
+padding: 10px 5px;
+font-size: 2.3rem;
+font-family: 'Bree Serif', serif;
+font-family: 'PT Serif', serif;
+
+}
+
+.box1{
+    text-decoration: none;
+    margin:8px 20px;
+    padding:8px 45px;
+
+}
+.box1 ul li{
+    margin:8px 10px;
+    padding:8px 25px;
+    font-size: 1.3rem;
+
+    
+}
+
+
+    
+
+    
+    
+    
+    
+     */

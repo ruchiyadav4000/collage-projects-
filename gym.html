@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fitness</title>
+  </head>
+  <!-- <link rel="stylesheet" href="gym.css"> -->
+  <style>
+    body {
+      margin: 0px;
+      padding: 0px;
+      background: url("gym.jpg/dumbbell-1966247_1920.jpg");
+      color: white;
+      font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+        sans-serif;
+    }
+    .left {
+      position: absolute;
+      /* border: 2px solid red; */
+      display: inline-block;
+      left: 30px;
+      top: 20px;
+      clear: both;
+      overflow: auto;
+    }
+
+    .mid {
+      /* border: 2px solid rgb(212, 225, 166); */
+      display: block;
+      width: 700px;
+      margin: 30px auto;
+      clear: both;
+      overflow: auto;
+
+      /* padding:12px ; */
+    }
+    .right {
+      /* border: 2px solid rgb(17, 145, 17); */
+      display: inline-block;
+      position: absolute;
+      right: 34px;
+      top: 20px;
+      clear: both;
+      overflow: none;
+    }
+
+    .navvar li a {
+      text-decoration: none;
+      color: white;
+      padding: 14px 13px;
+      font-size: 23px;
+      clear: both;
+      overflow: none;
+      position: static;
+    }
+    .navvar li {
+      display: inline-block;
+      overflow: none;
+      clear: both;
+    }
+    .navvar li a:hover,
+    .navvar li a.active {
+      text-decoration: underline;
+      color: gray;
+      clear: both;
+    }
+    .left img {
+      box-sizing: border-box;
+      width: 80px;
+      height: 63px;
+      filter: invert(100%);
+      padding: 2px;
+      margin-left: 20px;
+      display: inline;
+      overflow: none;
+      clear: both;
+      float: left;
+    }
+    .left div {
+      text-align: center;
+      margin: 0px;
+      padding: 0%;
+      clear: both;
+      float: left;
+    }
+
+    .btn {
+      margin: 0px 9px;
+      background-color: black;
+      color: white;
+      padding: 10px 10px;
+      border: 2px solid gray;
+      border-radius: 12px;
+      font-size: 14px;
+      cursor: pointer;
+      clear: both;
+    }
+    .right,
+    button {
+      clear: both;
+      overflow: none;
+      position: -webkit-sticky;
+    }
+    .btn:hover {
+      background-color: rgb(53, 48, 48);
+    }
+    .header h4 {
+      text-align: center;
+      box-sizing: border-box;
+      padding: 2px;
+      margin: 2px;
+      margin-left: 2px auto;
+      clear: both;
+    }
+    .container {
+      border: 2px solid white;
+      margin-top: 200px;
+      width: 300px;
+      height: 350px;
+      margin-left: 50px;
+      border-radius: 20px;
+      box-sizing: border-box;
+    }
+    .container h4 {
+      text-align: center;
+      font-size: 24px;
+      padding: 0px;
+    }
+
+    .container input {
+      width: 200px;
+      text-align: center;
+      /* margin:2px;
+    padding: 0px; */
+      text-align: center;
+      margin: 13px;
+      padding: 3px;
+      margin-left: 40px;
+    }
+    input:hover {
+      background-color: whitesmoke;
+    }
+    #submit button {
+      color: white;
+      background-color: black;
+      text-align: center;
+      margin: 8px;
+      border: 2px solid gray;
+      padding: 3px;
+      border-radius: 10px;
+      font-size: 22px;
+      width: 55%;
+      margin: auto;
+      margin-left: 58px;
+      cursor: pointer;
+      font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+        sans-serif;
+      clear: both;
+    }
+    #submit:hover {
+      background-color: gray;
+    }
+  </style>
+  <body>
+    <header class="header">
+      <div class="left">
+        <img src="gym.jpg/gym-7936489_1280.png" alt="" />
+        <h4>RUCHI FITNESS</h4>
+      </div>
+
+      <div class="mid">
+        <ul class="navvar">
+          <li><a href="http://www.youtube.com" target="_blank">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="callus.html">Contact Us</a></li>
+          <li><a href="#">Fitness Calculator</a></li>
+        </ul>
+      </div>
+
+      <div class="right">
+        <button class="btn">Call US</button>
+        <button class="btn">Email us</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <h4>join the no.1 gym</h4>
+      <form action="no-action">
+        <div class="input">
+          <div>
+            <input type="text" placeholder="Enter your Name" required />
+          </div>
+          <div>
+            <input type="number" placeholder="Enter your Phone no" required />
+          </div>
+          <div>
+            <input type="text" placeholder="Enter your Address" required />
+          </div>
+          <div>
+            <input type="email" placeholder="Enter your Email" required />
+          </div>
+        </div>
+
+        <div id="submit">
+          <button>submit</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
